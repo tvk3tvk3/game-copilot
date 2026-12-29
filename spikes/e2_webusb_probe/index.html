@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Copilot · E2 WebUSB 探针</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1115;
+      --card: #171a21;
+      --border: #2a2f3a;
+      --accent: #3b82f6;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --err: #ef4444;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    h1 { font-size: 18px; margin: 0 0 12px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+    button {
+      background: #232834;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    button.danger { background: #7f1d1d; border-color: #991b1b; color: #fff; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    .status {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      background: #232834;
+      margin-right: 6px;
+    }
+    .badge.ok { background: #14532d; color: #86efac; }
+    .badge.warn { background: #78350f; color: #fde68a; }
+    canvas#preview {
+      width: 330px;
+      height: 586px;
+      background: #000;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      cursor: crosshair;
+      display: block;
+    }
+    pre#log {
+      margin: 0;
+      height: 586px;
+      overflow: auto;
+      background: #0a0c10;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 12px;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+    .tip { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Game Copilot · Spike E2（纯浏览器 WebUSB + private-focus 副屏 + 画中画保活）</h1>
+  <div class="card" style="margin-bottom: 14px;">
+    <div class="row">
+      <button id="btnConnect" class="primary">1. WebUSB 连接手机</button>
+      <button id="btnStartVD" disabled>2. 拉起 private-focus 副屏</button>
+      <button id="btnMoveGame" disabled>3. 迁移微信小游戏到副屏</button>
+      <button id="btnShot" disabled>4. 抓帧</button>
+      <button id="btnTapContinue" disabled>5. 测试点击 (0.81, 0.94)</button>
+      <button id="btnPip" disabled>打开画中画小窗 (PiP)</button>
+      <button id="btnStop" class="danger" disabled>停止并清理</button>
+    </div>
+    <div class="status" id="statusBar">
+      <span class="badge" id="bConn">未连接</span>
+      <span class="badge" id="bVD">副屏: 无</span>
+      <span class="badge" id="bFocus">顶层焦点: -</span>
+      <span class="badge" id="bTask">任务: -</span>
+      <span style="margin-left:8px;">提示：若连接报错被占用，请先在终端执行 <code>adb kill-server</code>。</span>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <canvas id="preview" width="720" height="1280"></canvas>
+      <div class="tip">点击预览画面任意位置，将先执行 guard() 校验再向副屏发送对应归一化坐标点击。</div>
+    </div>
+    <div class="card">
+      <pre id="log"></pre>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

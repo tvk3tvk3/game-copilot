@@ -1,0 +1,1615 @@
+{
+  "start": {
+    "pid": 21196,
+    "wid": 13336,
+    "rect": [
+      328,
+      158,
+      796,
+      722
+    ],
+    "front": 71999,
+    "cover_bounds": false
+  },
+  "remote": 21203,
+  "points": {
+    "mapping": [
+      724,
+      682
+    ],
+    "dialogue": [
+      759,
+      682
+    ],
+    "center": [
+      605,
+      361
+    ],
+    "sidebar": [
+      23,
+      22
+    ],
+    "more": [
+      654,
+      22
+    ],
+    "领取": [
+      368,
+      121
+    ],
+    "Q": [
+      726,
+      681
+    ]
+  },
+  "hits": {
+    "mapping": {
+      "role": "AXImage",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "canvas",
+      "customCount": 0
+    },
+    "dialogue": {
+      "role": "AXImage",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "canvas",
+      "customCount": 0
+    },
+    "center": {
+      "role": "AXImage",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "canvas",
+      "customCount": 0
+    },
+    "sidebar": {
+      "role": "AXImage",
+      "rect": [
+        14,
+        12,
+        20,
+        20
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    "more": {
+      "role": "AXImage",
+      "rect": [
+        633,
+        6,
+        40,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    "领取": {
+      "role": "AXStaticText",
+      "rect": [
+        355,
+        112,
+        26,
+        18
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Value": "领取",
+      "customCount": 0
+    },
+    "Q": {
+      "role": "AXImage",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "canvas",
+      "customCount": 0
+    }
+  },
+  "nodes": [
+    {
+      "depth": 0,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        722
+      ],
+      "actions": [],
+      "Title": "我在古代有座城",
+      "customCount": 0
+    },
+    {
+      "depth": 1,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        722
+      ],
+      "actions": [],
+      "customCount": 0
+    },
+    {
+      "depth": 2,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        722
+      ],
+      "actions": [],
+      "customCount": 0
+    },
+    {
+      "depth": 3,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        722
+      ],
+      "actions": [],
+      "customCount": 0
+    },
+    {
+      "depth": 4,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        722
+      ],
+      "actions": [],
+      "customCount": 0
+    },
+    {
+      "depth": 5,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        722
+      ],
+      "actions": [],
+      "customCount": 0
+    },
+    {
+      "depth": 6,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        722
+      ],
+      "actions": [],
+      "customCount": 0
+    },
+    {
+      "depth": 5,
+      "role": "AXWebArea",
+      "rect": [
+        0,
+        0,
+        796,
+        722
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Title": "GameIndex",
+      "customCount": 0
+    },
+    {
+      "depth": 6,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        414,
+        722
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "external_container_left",
+      "customCount": 0
+    },
+    {
+      "depth": 7,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        44,
+        414,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 8,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        44,
+        414,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXWebArea",
+      "rect": [
+        0,
+        44,
+        414,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 10,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        44,
+        414,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "app",
+      "customCount": 0
+    },
+    {
+      "depth": 11,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        44,
+        414,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 12,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        44,
+        414,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 13,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        44,
+        56,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXButton",
+      "rect": [
+        4,
+        56,
+        48,
+        48
+      ],
+      "actions": [
+        "AXPress",
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Title": "福利",
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXButton",
+      "rect": [
+        4,
+        124,
+        48,
+        48
+      ],
+      "actions": [
+        "AXPress",
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Title": "朋友",
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXButton",
+      "rect": [
+        4,
+        192,
+        48,
+        48
+      ],
+      "actions": [
+        "AXPress",
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Title": "圈子",
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXButton",
+      "rect": [
+        10,
+        501,
+        36,
+        36
+      ],
+      "actions": [
+        "AXPress",
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXButton",
+      "rect": [
+        10,
+        553,
+        36,
+        36
+      ],
+      "actions": [
+        "AXPress",
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXGroup",
+      "rect": [
+        10,
+        605,
+        36,
+        36
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 15,
+      "role": "AXButton",
+      "rect": [
+        10,
+        605,
+        36,
+        36
+      ],
+      "actions": [
+        "AXPress",
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXButton",
+      "rect": [
+        10,
+        674,
+        36,
+        36
+      ],
+      "actions": [
+        "AXPress",
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 13,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 15,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 16,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 17,
+      "role": "AXWebArea",
+      "rect": [
+        56,
+        44,
+        358,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 18,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        214
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 19,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        214
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 20,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        118
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 21,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        118
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 22,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        118
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 23,
+      "role": "AXGroup",
+      "rect": [
+        56,
+        44,
+        358,
+        118
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 23,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        60,
+        326,
+        21
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 24,
+      "role": "AXGroup",
+      "rect": [
+        96,
+        60,
+        58,
+        21
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 25,
+      "role": "AXStaticText",
+      "rect": [
+        96,
+        60,
+        58,
+        21
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Value": "礼包中心",
+      "customCount": 0
+    },
+    {
+      "depth": 24,
+      "role": "AXStaticText",
+      "rect": [
+        161,
+        62,
+        74,
+        17
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Value": "游戏专属礼包",
+      "customCount": 0
+    },
+    {
+      "depth": 23,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        97,
+        326,
+        49
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 24,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        97,
+        326,
+        49
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 25,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        97,
+        326,
+        49
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 26,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        97,
+        326,
+        49
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 27,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        97,
+        326,
+        49
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 28,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        97,
+        326,
+        49
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 29,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        103,
+        258,
+        36
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 30,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        103,
+        35,
+        36
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 30,
+      "role": "AXGroup",
+      "rect": [
+        116,
+        105,
+        214,
+        18
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 31,
+      "role": "AXStaticText",
+      "rect": [
+        116,
+        105,
+        89,
+        18
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Value": "每日登录礼包",
+      "customCount": 0
+    },
+    {
+      "depth": 30,
+      "role": "AXGroup",
+      "rect": [
+        116,
+        122,
+        214,
+        16
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 31,
+      "role": "AXStaticText",
+      "rect": [
+        116,
+        122,
+        46,
+        16
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 29,
+      "role": "AXGroup",
+      "rect": [
+        338,
+        103,
+        60,
+        36
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 30,
+      "role": "AXGroup",
+      "rect": [
+        338,
+        107,
+        60,
+        29
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 31,
+      "role": "AXStaticText",
+      "rect": [
+        355,
+        112,
+        26,
+        18
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Value": "领取",
+      "customCount": 0
+    },
+    {
+      "depth": 28,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        145,
+        326,
+        0
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 27,
+      "role": "AXGroup",
+      "rect": [
+        72,
+        145,
+        326,
+        0
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 11,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        44,
+        414,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "coverViewRenderRoot",
+      "customCount": 0
+    },
+    {
+      "depth": 12,
+      "role": "AXGroup",
+      "rect": [
+        16,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "adCoverViewRenderRoot",
+      "customCount": 0
+    },
+    {
+      "depth": 6,
+      "role": "AXGroup",
+      "rect": [
+        414,
+        0,
+        382,
+        722
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "container",
+      "customCount": 0
+    },
+    {
+      "depth": 7,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "background",
+      "customCount": 0
+    },
+    {
+      "depth": 7,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        44
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 8,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        796,
+        44
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXGroup",
+      "rect": [
+        8,
+        6,
+        32,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 10,
+      "role": "AXGroup",
+      "rect": [
+        8,
+        6,
+        32,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 11,
+      "role": "AXImage",
+      "rect": [
+        14,
+        12,
+        20,
+        20
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXGroup",
+      "rect": [
+        349,
+        12,
+        98,
+        20
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 10,
+      "role": "AXStaticText",
+      "rect": [
+        349,
+        13,
+        98,
+        18
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Value": "我在古代有座城",
+      "customCount": 0
+    },
+    {
+      "depth": 7,
+      "role": "AXGroup",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "render_root_wraper",
+      "customCount": 0
+    },
+    {
+      "depth": 8,
+      "role": "AXGroup",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "scale_root",
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXGroup",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "render_root",
+      "customCount": 0
+    },
+    {
+      "depth": 10,
+      "role": "AXGroup",
+      "rect": [
+        795,
+        44,
+        1,
+        0
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "screen_canvas_container",
+      "customCount": 0
+    },
+    {
+      "depth": 10,
+      "role": "AXGroup",
+      "rect": [
+        795,
+        44,
+        1,
+        0
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "cover_view_container",
+      "customCount": 0
+    },
+    {
+      "depth": 10,
+      "role": "AXImage",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "canvas",
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXGroup",
+      "rect": [
+        414,
+        44,
+        382,
+        678
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 10,
+      "role": "AXGroup",
+      "rect": [
+        699,
+        655,
+        54,
+        54
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 11,
+      "role": "AXGroup",
+      "rect": [
+        699,
+        655,
+        54,
+        54
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 12,
+      "role": "AXGroup",
+      "rect": [
+        704,
+        660,
+        44,
+        44
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 13,
+      "role": "AXGroup",
+      "rect": [
+        704,
+        660,
+        44,
+        44
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 14,
+      "role": "AXGroup",
+      "rect": [
+        715,
+        671,
+        22,
+        22
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 15,
+      "role": "AXStaticText",
+      "rect": [
+        719,
+        672,
+        14,
+        19
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "Value": "Q",
+      "customCount": 0
+    },
+    {
+      "depth": 7,
+      "role": "AXGroup",
+      "rect": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "coverview_root",
+      "customCount": 0
+    },
+    {
+      "depth": 7,
+      "role": "AXGroup",
+      "rect": [
+        414,
+        0,
+        382,
+        722
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "drag_wrapper",
+      "customCount": 0
+    },
+    {
+      "depth": 8,
+      "role": "AXGroup",
+      "rect": [
+        414,
+        0,
+        382,
+        722
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "drag_contianer",
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXGroup",
+      "rect": [
+        465,
+        317,
+        280,
+        88
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 10,
+      "role": "AXStaticText",
+      "rect": [
+        497,
+        351,
+        216,
+        19
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 7,
+      "role": "AXGroup",
+      "rect": [
+        632,
+        6,
+        158,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "capsule",
+      "customCount": 0
+    },
+    {
+      "depth": 8,
+      "role": "AXGroup",
+      "rect": [
+        633,
+        6,
+        40,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXImage",
+      "rect": [
+        633,
+        6,
+        40,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 8,
+      "role": "AXGroup",
+      "rect": [
+        673,
+        6,
+        38,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXImage",
+      "rect": [
+        673,
+        6,
+        38,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 8,
+      "role": "AXGroup",
+      "rect": [
+        711,
+        6,
+        38,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXImage",
+      "rect": [
+        711,
+        6,
+        38,
+        32
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 8,
+      "role": "AXGroup",
+      "rect": [
+        749,
+        7,
+        40,
+        31
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 9,
+      "role": "AXImage",
+      "rect": [
+        749,
+        7,
+        40,
+        31
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "customCount": 0
+    },
+    {
+      "depth": 6,
+      "role": "AXGroup",
+      "rect": [
+        795,
+        0,
+        1,
+        722
+      ],
+      "actions": [
+        "AXShowMenu",
+        "AXScrollToVisible"
+      ],
+      "DOMIdentifier": "external_container_right",
+      "customCount": 0
+    },
+    {
+      "depth": 4,
+      "role": "AXGroup",
+      "rect": [
+        40,
+        0,
+        590,
+        44
+      ],
+      "actions": [],
+      "customCount": 0
+    }
+  ],
+  "end": {
+    "pid": 21196,
+    "wid": 13336,
+    "rect": [
+      328,
+      158,
+      796,
+      722
+    ],
+    "front": 71999,
+    "cover_bounds": false
+  }
+}

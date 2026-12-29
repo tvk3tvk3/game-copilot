@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+export ADB="$PWD/.tools/platform-tools/adb"
+export PATH="$PWD/.tools/platform-tools:$PWD/.tools/scrcpy-macos-aarch64-v5.2:$PATH"
+export SCRCPY_SERVER_PATH="$PWD/.tools/scrcpy-macos-aarch64-v5.2/scrcpy-server"
+exec .venv/bin/python -u probe.py "$@"

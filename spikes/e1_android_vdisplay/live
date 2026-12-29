@@ -1,0 +1,4 @@
+#!/bin/sh
+cd "$(dirname "$0")" || exit 1
+export ADB="$PWD/.tools/platform-tools/adb"
+exec .venv/bin/python -u live.py

@@ -1,0 +1,49 @@
+# OS & Editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+dist/
+
+# Secrets & Local Config
+.env
+.env.*
+*.pem
+*.key
+
+# Heavy Upstream Clones, Toolchains & Build Outputs
+spikes/mac_t05_cua_audit/cua_upstream/
+spikes/e1_android_vdisplay/.tools/
+spikes/e1_android_vdisplay/work/
+spikes/mac_gamepad/.work/
+spikes/mac_gamepad/gamepad-observer
+spikes/mac_gamepad/gamepad-probe
+app/android/build_classes/
+app/server/data/
+
+# Runtime Artifacts, Logs, Sockets & Private Screenshots
+runs/
+out/
+out_keymap/
+*.sock
+*.pid
+*.log
+*.mkv
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.zip
+
+# Allow README showcase screenshots and GIFs
+!docs/media/
+!docs/media/*.png
+!docs/media/*.jpg
+!docs/media/*.gif
+!docs/media/*.webp

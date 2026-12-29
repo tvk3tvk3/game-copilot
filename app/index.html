@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Copilot · 跨平台网页端</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <strong>Game Copilot</strong>
+      <span class="subtitle">WebUSB 私有副屏 · BYOK</span>
+    </div>
+    <div class="badges">
+      <span class="badge" id="badgeDriver">未连接</span>
+      <span class="badge" id="badgeAgent">Agent: 待机</span>
+      <span class="badge" id="badgeFocus">顶层焦点: -</span>
+    </div>
+    <div class="top-actions">
+      <button id="btnPip" disabled>画中画小窗 (PiP)</button>
+      <button id="btnStopAll" class="danger" disabled>停止并清理</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Left: Setup & Controls -->
+    <section class="panel controls">
+      <div class="card">
+        <div class="card-title">1. 数据线连接 Android 手机</div>
+        <p class="hint">
+          请使用 Chrome / Edge，在手机「开发者选项」中开启 <b>USB 调试</b>。如电脑后台开过手机助手或命令行 adb，请先执行 <code>adb kill-server</code>。
+        </p>
+        <div class="row">
+          <button id="btnConnect" class="primary">WebUSB 连接手机</button>
+          <button id="btnStartVD" disabled>拉起防抢焦副屏</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">2. 绑定游戏（微信小游戏 / 任意 APK）</div>
+        <p class="hint">请先在手机主屏打开目标小游戏或原生游戏，再点击扫描并迁移到后台副屏。</p>
+        <div class="row">
+          <button id="btnScanTasks" disabled>扫描主屏可见游戏</button>
+          <button id="btnBindTask" class="primary" disabled>迁移到副屏</button>
+        </div>
+        <select id="selTask" disabled>
+          <option value="">-- 请先扫描主屏可见任务 --</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <div class="card-title">3. 个人模型配置 (BYOK · 仅存本地浏览器)</div>
+        <label class="field">
+          <span>接口协议</span>
+          <select id="cfgProvider">
+            <option value="gemini">Google Gemini（原生支持浏览器 CORS）</option>
+            <option value="openai_compatible">OpenAI 兼容（OpenRouter / 支持 CORS 的端点）</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Base URL</span>
+          <input id="cfgBaseUrl" type="text" placeholder="https://generativelanguage.googleapis.com/v1beta" />
+        </label>
+        <label class="field">
+          <span>快脑模型 · System 1（推荐低延迟多模态模型）</span>
+          <input id="cfgModel" type="text" placeholder="gpt-4o-mini / gemini-2.5-flash" />
+        </label>
+        <label class="field">
+          <span>慢脑规划模型 · System 2（可选，留空自动复用主模型）</span>
+          <input id="cfgPlannerModel" type="text" placeholder="留空则单脑自动反思，如 gpt-4o / qwen-vl-max" />
+        </label>
+        <label class="field">
+          <span>API Key（仅存本机 localStorage）</span>
+          <input id="cfgApiKey" type="password" placeholder="粘贴你的个人 API Key" />
+        </label>
+        <label class="field">
+          <span>快脑步进间隔 (ms)</span>
+          <input id="cfgInterval" type="number" min="250" step="100" value="600" />
+        </label>
+        <label class="check-row">
+          <input id="cfgSkillCache" type="checkbox" checked />
+          <span>启用 L1 视觉模板自学习缓存（5ms 秒点重复按钮）</span>
+        </label>
+        <label class="check-row">
+          <input id="cfgDisableThink" type="checkbox" />
+          <span>强制关闭模型思考（更快，但 Qwen 等走位可能降智）</span>
+        </label>
+        <div class="row" style="margin-top:8px;">
+          <button id="btnSaveCfg">保存配置</button>
+          <button id="btnBenchModels">一键测速各模型</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">4. 托管目标、机制记忆与运行控制</div>
+        <select id="selGoal"></select>
+        <textarea id="txtGoal" rows="2" placeholder="描述你想让助手自动完成的无害目标..."></textarea>
+        <label class="field" style="margin-top: 8px;">
+          <span>游戏操控机制笔记（双脑共享，可手动补充）</span>
+          <textarea id="txtMechanics" rows="2" style="margin-top:0;" placeholder="例如：拖拽屏幕虚拟摇杆控制主角移动，走到绿圈/建造点自动触发交互"></textarea>
+        </label>
+        <div id="dynamicsBox" class="hint" style="margin-bottom: 4px; color: #86efac;">动力学模型：首次移动时自动 1.2s 标定（也可手动点下方标定）</div>
+        <div id="subgoalBox" class="hint" style="margin-bottom: 6px; color: #93c5fd;"></div>
+        <div class="skill-bar">
+          <div class="skill-bar-head">
+            <span>L1 视觉技能 & 云端自动同步（<b id="skillCount">0</b>）</span>
+            <button id="btnClearSkills" style="padding:2px 7px;font-size:11px;">清空</button>
+          </div>
+          <div class="row" style="margin-bottom:6px;">
+            <input id="txtGameTitle" type="text" placeholder="游戏名称（自动识别，也可手动填）" style="flex:2;font-size:11px;padding:4px 7px;" />
+            <button id="btnPullPack" style="padding:4px 7px;font-size:11px;">重新拉取</button>
+          </div>
+          <div id="skillList" class="skill-pills">
+            <span class="hint" style="margin:0;">运行中自动学习并实时沉淀至云端，同游戏用户自动复用...</span>
+          </div>
+          <div class="row" style="margin-top:6px;">
+            <button id="btnExportPack" style="padding:3px 7px;font-size:11px;">导出 .gcskill.json</button>
+            <button id="btnImportPack" style="padding:3px 7px;font-size:11px;">导入技能包</button>
+            <input id="fileImportPack" type="file" accept=".json,.gcskill.json" style="display:none;" />
+          </div>
+        </div>
+        <div class="row" style="margin-top: 6px;">
+          <button id="btnAgentStart" class="primary" disabled>启动自动托管</button>
+          <button id="btnAgentPause" disabled>暂停</button>
+          <button id="btnCalibrate" disabled>1.2s 动力学标定</button>
+        </div>
+        <div id="riskBanner" class="risk-banner hidden">
+          <div class="risk-title">⚠️ 拦截高危操作，等待确认</div>
+          <div id="riskDesc" class="risk-desc"></div>
+          <div class="row" style="margin-top: 8px;">
+            <button id="btnRiskApprove" class="danger">确认执行本次</button>
+            <button id="btnRiskSkip">跳过并保持暂停</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Center: Live Preview -->
+    <section class="panel preview-panel">
+      <div class="card preview-card">
+        <div class="card-head">
+          <span class="card-title" style="margin:0;">副屏实时画面（支持点击 / 长按 / 拖拽）</span>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <button id="btnRecGif" style="padding:3px 8px;font-size:11px;" disabled>录12s动图</button>
+            <span class="badge" id="badgeFps">0 fps</span>
+            <select id="selFps" style="width:auto;padding:4px 6px;" disabled>
+              <option value="8">8 fps</option>
+              <option value="12" selected>12 fps</option>
+              <option value="18">18 fps</option>
+            </select>
+          </div>
+        </div>
+        <canvas id="preview" width="720" height="1280" style="touch-action:none;"></canvas>
+      </div>
+    </section>
+
+    <!-- Right: Logs -->
+    <section class="panel log-panel">
+      <div class="card log-card">
+        <div class="card-head">
+          <span class="card-title" style="margin:0;">运行与守卫日志</span>
+          <div style="display:flex;gap:6px;">
+            <button id="btnCopyLog">复制日志</button>
+            <button id="btnClearLog">清空</button>
+          </div>
+        </div>
+        <div id="logList" class="log-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
